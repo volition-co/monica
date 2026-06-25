@@ -1,11 +1,4 @@
-<p align="center">
 
-![Monica’s Logo](https://user-images.githubusercontent.com/61099/242266547-63d98bd9-35f3-4dfe-92f4-a4a8dd75aa5c.png)
-
-</p>
-<h1 align="center">Document your life</h1>
-
-<div align="center">
 
 [![Docker pulls](https://img.shields.io/docker/pulls/library/monica)](https://hub.docker.com/_/monica/)
 ![Lines of code](https://sloc.xyz/github/monicahq/monica/)
