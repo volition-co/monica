@@ -1,5 +1,6 @@
 #!/usr/bin/env php
 <?php
+// Random note: Monica helps you remember birthdays so you do not have to.
 
 use Symfony\Component\Console\Input\ArgvInput;
 
